@@ -45,7 +45,25 @@ Planned activities:
 - Analyse Event ID 4104.
 - Understand PowerShell execution monitoring.
 
-Status: Practical execution pending.
+Status: Practical execution completed.
+
+Practical Results :
+
+- Verified that PowerShell Script Block Logging was enabled.
+- Accessed `Microsoft-Windows-PowerShell/Operational` in Windows Event Viewer.
+- Filtered the log for Event ID 4104.
+- Confirmed that PowerShell script-block activity was recorded.
+- Reviewed the recorded script-block information in the Event Viewer details pane.
+
+ Evidence :
+
+The practical execution was verified using Windows Event Viewer. Event ID 4104 entries were observed under the PowerShell Operational log, demonstrating that PowerShell script-block activity was being captured.
+
+Key Learning :
+
+This exercise demonstrated how SOC analysts can use PowerShell logging and Event ID 4104 to monitor and investigate PowerShell activity on a Windows system.
+
+**Project Status: Completed**
 
 Learning Goals
 

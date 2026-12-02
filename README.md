@@ -30,7 +30,26 @@ Activities performed:
 - Examined XML event details.
 - Identified Logon Type 5 (Service Logon).
 
-Status: Initial practical analysis completed. Further investigation pending.
+Status: practical execution completed.
+
+Practical Results
+
+- Navigated Windows Security audit logs.
+- Filtered Event IDs 4624 and 4625.
+- Analysed successful authentication events.
+- Examined XML event details.
+- Identified Logon Type 5 (Service Logon).
+- Reviewed authentication event information for security analysis.
+
+Evidence
+
+The practical analysis was performed using Windows Event Viewer and Windows Security audit logs. Authentication events were reviewed using Event IDs 4624 and 4625, including examination of the event details and Logon Type information.
+
+Key Learning
+
+This exercise demonstrated how SOC analysts can use Windows Security event logs to monitor authentication activity and investigate successful and failed login events.
+
+Project Status: Completed
 
 Project 02: PowerShell Activity Monitoring
 

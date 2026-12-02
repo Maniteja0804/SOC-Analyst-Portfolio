@@ -1,0 +1,37 @@
+Project 02: PowerShell Activity Monitoring
+
+Objective
+
+Monitor PowerShell activity using Windows Event Viewer and investigate PowerShell script execution events.
+
+Tools Used
+
+- Windows PowerShell
+- Windows Event Viewer
+- Windows PowerShell Operational Logs
+
+Event ID Analyzed
+
+- 4104: PowerShell Script Block Logging
+
+Investigation Process
+
+1. Opened Windows PowerShell.
+2. Executed basic PowerShell commands for testing.
+3. Opened Windows Event Viewer.
+4. Navigated to Applications and Services Logs.
+5. Accessed Microsoft → Windows → PowerShell → Operational.
+6. Located Event ID 4104.
+7. Examined the recorded PowerShell script block details.
+
+Security Relevance
+
+Event ID 4104 helps SOC analysts monitor PowerShell script execution and investigate potentially suspicious command activity.
+
+Evidence
+
+Screenshots demonstrating PowerShell command execution, Event Viewer navigation, and Event ID 4104 details are available in the evidence folder.
+
+Conclusion
+
+Successfully investigated PowerShell activity using Windows Event Viewer and examined Script Block Logging events.
